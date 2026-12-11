@@ -1,5 +1,5 @@
 core_api_hdr = snippets.symbol_visibility_header(
-  'core_api.hpp',
+  'core/api.hpp',
   namespace: 'CORE',
 )
 install_headers(core_api_hdr, subdir: 'core')
